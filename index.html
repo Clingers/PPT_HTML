@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="tokyo-night">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>概率分布基础概念</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/base.css">
+<link rel="stylesheet" id="theme-link" href="../../assets/themes/tokyo-night.css">
+<link rel="stylesheet" href="../../assets/animations/animations.css">
+</head>
+<body>
+<div class="deck">
+
+  <!-- 1. Cover -->
+  <section class="slide" data-title="Cover">
+    <p class="kicker">Probability Distributions</p>
+    <h1 class="h1 anim-fade-up" data-anim="fade-up">概率分布基础概念</h1>
+    <p class="lede">面向研究生的概念与常见分布</p>
+    <div class="deck-footer"><span class="slide-number" data-current="1" data-total="12"></span></div>
+  </section>
+
+  <!-- 2. Outline -->
+  <section class="slide" data-title="Outline">
+    <p class="kicker">Agenda</p>
+    <h2 class="h2">本次内容</h2>
+    <ul>
+      <li>概率分布的定义</li>
+      <li>离散 vs 连续分布</li>
+      <li>常见离散分布</li>
+      <li>常见连续分布</li>
+      <li>示例与可视化</li>
+    </ul>
+  </section>
+
+  <!-- 3. Definition -->
+  <section class="slide" data-title="Definition">
+    <p class="kicker">概念</p>
+    <h2 class="h2">概率分布是什么？</h2>
+    <p class="lede">描述随机变量 所有可能取值 及其概率（质量或密度）的函数。</p>
+    <aside class="notes">在概率论中，分布函数 F(x)=P(X\le x)。离散变量对应概率质量函数 (PMF)，连续变量对应概率密度函数 (PDF)。</aside>
+  </section>
+
+  <!-- 4. Discrete vs Continuous -->
+  <section class="slide" data-title="Discrete vs Continuous">
+    <p class="kicker">分类</p>
+    <h2 class="h2">离散 / 连续</h2>
+    <div class="grid g2">
+      <div class="card"><h4>离散分布</h4><p class="dim">取值集合可数，如整数集合。</p></div>
+      <div class="card"><h4>连续分布</h4><p class="dim">取值在区间内无限，需密度函数。</p></div>
+    </div>
+  </section>
+
+  <!-- 5. Common Discrete -->
+  <section class="slide" data-title="Common Discrete">
+    <p class="kicker">离散分布</p>
+    <h2 class="h2">常见离散分布</h2>
+    <ul>
+      <li>伯努利分布 (Bernoulli)</li>
+      <li>二项分布 (Binomial)</li>
+      <li>几何分布 (Geometric)</li>
+      <li>泊松分布 (Poisson)</li>
+    </ul>
+  </section>
+
+  <!-- 6. Common Continuous -->
+  <section class="slide" data-title="Common Continuous">
+    <p class="kicker">连续分布</p>
+    <h2 class="h2">常见连续分布</h2>
+    <ul>
+      <li>均匀分布 (Uniform)</li>
+      <li>正态分布 (Normal, Gaussian)</li>
+      <li>指数分布 (Exponential)</li>
+      <li>β 分布 (Beta)</li>
+    </ul>
+  </section>
+
+  <!-- 7. Example Discrete -->
+  <section class="slide" data-title="Example Discrete">
+    <p class="kicker">示例</p>
+    <h2 class="h2">二项分布示例</h2>
+    <p class="lede">投掷 10 次硬币，出现正面次数的分布。</p>
+    <div class="notes">PMF: P(k)=C(10,k)·0.5^k·0.5^{10‑k}</div>
+  </section>
+
+  <!-- 8. Example Continuous -->
+  <section class="slide" data-title="Example Continuous">
+    <p class="kicker">示例</p>
+    <h2 class="h2">正态分布示例</h2>
+    <p class="lede">μ=0, σ=1 的标准正态分布。</p>
+    <div class="notes">PDF: f(x)=\frac{1}{\sqrt{2\pi}}e^{-x^2/2}</div>
+  </section>
+
+  <!-- 9. Visualization -->
+  <section class="slide" data-title="Visualization">
+    <p class="kicker">可视化</p>
+    <h2 class="h2">分布曲线（请自行渲染）</h2>
+    <p class="dim">在实际使用时，可嵌入 <code>&lt;canvas data-fx="…"&gt;</code> 或使用外部图片。</p>
+  </section>
+
+  <!-- 10. Summary -->
+  <section class="slide" data-title="Summary">
+    <p class="kicker">小结</p>
+    <h2 class="h2">关键点回顾</h2>
+    <ul>
+      <li>概率分布刻画随机变量的行为。</li>
+      <li>离散 vs 连续的区别在取值集合。</li>
+      <li>常见分布各有典型场景。</li>
+    </ul>
+  </section>
+
+  <!-- 11. References -->
+  <section class="slide" data-title="References">
+    <p class="kicker">参考文献</p>
+    <h2 class="h2">进一步阅读</h2>
+    <ul>
+      <li>《统计学习方法》 第三章</li>
+      <li>Wikipedia: Probability distribution</li>
+      <li>Statistical textbooks on discrete & continuous distributions</li>
+    </ul>
+  </section>
+
+  <!-- 12. Thanks -->
+  <section class="slide" data-title="Thanks">
+    <h1 class="h1">谢谢观看</h1>
+    <p class="lede">祝学习愉快</p>
+    <div class="deck-footer"><span class="slide-number" data-current="12" data-total="12"></span></div>
+  </section>
+
+</div>
+<script src="../../assets/runtime.js"></script>
+</body>
+</html>
